@@ -1,5 +1,13 @@
 # Weathera 🌤 | Smart HVAC Energy Optimizer
 
+[![Live Demo](https://img.shields.io/badge/Live-Streamlit%20App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://weatheraenergyoptimizator.streamlit.app)
+[![Case Study](https://img.shields.io/badge/Case_Study-Portfolio-1A1917?style=flat-square)](https://euchawin.vercel.app/projects/weathera)
+[![Award](https://img.shields.io/badge/Award-1st%20Place%20AiCE%20Warp%20Camp%202025-10B981?style=flat-square)](https://euchawin.vercel.app/projects/weathera)
+[![Python](https://img.shields.io/badge/Python-XGBoost%20%2B%20RF-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
+
+> 🏆 **First Place Winner** — AiCE Warp Camp Final Showcase 2025, CMKL University
+
 Weathera is an AI-powered thermostat and HVAC optimization system that predicts and minimizes energy consumption using ensemble Machine Learning. 
 
 This repository demonstrates a complete end-to-end ML pipeline: from raw thermostat sensor data processing and feature engineering to model training and deployment via a modern Streamlit dashboard.
